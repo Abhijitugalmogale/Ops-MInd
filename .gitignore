@@ -1,0 +1,9 @@
+node_modules
+.env
+uploads
+*.log
+dist
+.vscode
+.idea
+.DS_Store
+push_error.txt
